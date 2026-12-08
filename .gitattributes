@@ -1,0 +1,2 @@
+# The contracts are byte-for-byte the sources verified on the explorer (WVBC.sol has CRLF line endings).
+contracts/*.sol -text
